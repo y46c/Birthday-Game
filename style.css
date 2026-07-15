@@ -1,0 +1,604 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Cairo", sans-serif;
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #ff9a9e,
+        #fad0c4
+    );
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    overflow-x: hidden;
+
+    direction: rtl;
+
+}
+
+
+
+/* جميع الشاشات */
+
+#startScreen,
+#countdown,
+#game,
+#finishScreen,
+#surprise,
+#message {
+
+    text-align: center;
+
+    width: 90%;
+
+    max-width: 500px;
+
+    padding: 30px;
+
+}
+
+
+
+/* شاشة البداية */
+
+#startScreen h1 {
+
+    font-size: 40px;
+
+    color: white;
+
+    text-shadow:
+    0 0 10px #ff4081;
+
+    margin-bottom: 20px;
+
+}
+
+
+#startScreen p {
+
+    color: white;
+
+    font-size: 22px;
+
+    margin-bottom: 30px;
+
+}
+
+
+
+
+
+/* الأزرار */
+
+
+button {
+
+    border: none;
+
+    background: #ff4081;
+
+    color: white;
+
+    padding: 15px 35px;
+
+    border-radius: 50px;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.2);
+
+    transition:
+    0.3s;
+
+}
+
+
+
+button:hover {
+
+    transform: scale(1.05);
+
+    background: #e91e63;
+
+}
+
+
+
+
+
+/* العد التنازلي */
+
+
+#countdown {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+    rgba(0,0,0,0.45);
+
+    z-index: 9999;
+
+}
+
+
+
+#countText {
+
+    font-size: 120px;
+
+    color: white;
+
+    animation:
+    pulse 1s infinite;
+
+}
+
+
+
+
+
+/* صندوق الأسئلة */
+
+
+.questionBox {
+
+    background:
+    rgba(255,255,255,0.9);
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.15);
+
+}
+
+
+
+#question {
+
+    color:#d81b60;
+
+    font-size:25px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+
+input {
+
+
+    width:100%;
+
+    padding:15px;
+
+    border-radius:20px;
+
+    border:
+
+    2px solid #ff80ab;
+
+    font-size:18px;
+
+    outline:none;
+
+    margin-bottom:20px;
+
+    text-align:center;
+
+}
+
+
+
+input:focus {
+
+    border-color:#e91e63;
+
+}
+
+
+
+
+
+
+
+/* مشهد عيد الميلاد */
+
+
+#birthdayScene {
+
+    position:relative;
+
+}
+
+
+
+#teddy {
+
+
+    width:180px;
+
+    animation:
+
+    float 3s infinite ease-in-out;
+
+}
+
+
+
+#wish {
+
+    color:white;
+
+    margin:20px;
+
+    font-size:24px;
+
+}
+
+
+
+#cake {
+
+
+    width:220px;
+
+    margin-top:20px;
+
+    filter:
+
+    drop-shadow(0 0 10px pink);
+
+}
+
+
+
+#cakeContainer {
+
+
+    position:relative;
+
+    display:inline-block;
+
+}
+
+
+
+
+#age {
+
+
+    position:absolute;
+
+    top:45%;
+
+    left:50%;
+
+    transform:
+    translate(-50%,-50%);
+
+
+    color:white;
+
+    font-size:35px;
+
+    font-weight:bold;
+
+    text-shadow:
+    1px 1px 5px black;
+
+}
+
+
+
+
+
+/* الشموع */
+
+
+.flame {
+
+
+    position:absolute;
+
+    top:-10px;
+
+    font-size:35px;
+
+}
+
+
+
+.flame1 {
+
+    left:40%;
+
+}
+
+
+
+.flame2 {
+
+    right:40%;
+
+}
+
+
+
+
+
+
+/* الرسالة النهائية */
+
+
+#message {
+
+
+    background:
+    rgba(255,255,255,0.9);
+
+
+    border-radius:25px;
+
+
+    padding:30px;
+
+
+    box-shadow:
+
+    0 10px 30px rgba(0,0,0,0.2);
+
+
+}
+
+
+
+#message h1 {
+
+
+    color:#e91e63;
+
+    margin-bottom:20px;
+
+}
+
+
+
+#letter {
+
+
+    white-space:pre-line;
+
+
+    font-size:20px;
+
+
+    line-height:2;
+
+
+    color:#444;
+
+}
+
+
+
+
+
+
+
+/* القلوب */
+
+.hearts {
+
+
+    position:fixed;
+
+    bottom:-30px;
+
+    font-size:30px;
+
+    animation:
+
+    heartUp 6s linear forwards;
+
+
+    z-index:9999;
+
+}
+
+
+
+
+
+/* الحركات */
+
+
+@keyframes pulse {
+
+
+    0% {
+
+        transform:scale(1);
+
+    }
+
+
+    50% {
+
+        transform:scale(1.2);
+
+    }
+
+
+    100% {
+
+        transform:scale(1);
+
+    }
+
+
+}
+
+
+
+
+
+@keyframes float {
+
+
+    0% {
+
+        transform:translateY(0);
+
+    }
+
+
+    50% {
+
+        transform:translateY(-20px);
+
+    }
+
+
+    100% {
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+
+
+
+@keyframes heartUp {
+
+
+    from {
+
+        transform:
+        translateY(0);
+
+        opacity:1;
+
+    }
+
+
+    to {
+
+        transform:
+        translateY(-100vh);
+
+        opacity:0;
+
+    }
+
+}
+
+
+
+
+
+
+@keyframes fallFlower {
+
+
+    from {
+
+        transform:
+        translateY(0)
+        rotate(0deg);
+
+    }
+
+
+    to {
+
+        transform:
+        translateY(110vh)
+        rotate(360deg);
+
+    }
+
+}
+
+
+
+
+/* تجاوب الهاتف */
+
+
+@media(max-width:600px){
+
+
+    #startScreen h1 {
+
+        font-size:32px;
+
+    }
+
+
+
+    #question {
+
+        font-size:21px;
+
+    }
+
+
+
+    #teddy {
+
+        width:140px;
+
+    }
+
+
+
+    #cake {
+
+        width:180px;
+
+    }
+
+
+
+    #countText {
+
+        font-size:90px;
+
+    }
+
+
+}

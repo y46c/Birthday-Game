@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>عيد ميلاد سعيد ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+
+<body>
+
+
+<!-- شاشة البداية -->
+
+<div id="startScreen">
+
+    <h1>
+        🎂<br>
+        لديكِ مفاجأة صغيرة
+        <br>🎂
+    </h1>
+
+
+    <p>
+        صُنعت هذه اللعبة خصيصاً لكِ ❤️
+    </p>
+
+
+    <button id="startBtn">
+        ابدئي المفاجأة
+    </button>
+
+
+</div>
+
+
+
+<!-- العد التنازلي -->
+
+<div id="countdown" style="display:none;">
+
+    <h1 id="countText">3</h1>
+
+</div>
+
+
+
+
+<!-- اللعبة -->
+
+<div id="game" style="display:none;">
+
+
+    <div class="questionBox">
+
+
+        <h2 id="question"></h2>
+
+
+        <input 
+        type="text"
+        id="answer"
+        placeholder="اكتبي جوابك هنا">
+
+
+        <br>
+
+
+        <button id="nextBtn">
+            التالي ❤️
+        </button>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<!-- النهاية -->
+
+<div id="finishScreen" style="display:none;text-align:center;">
+
+
+<h1>
+🎉 أحسنتِ
+</h1>
+
+
+<h2>
+خلصتي كل الأسئلة بنجاح ❤️
+</h2>
+
+
+<p style="font-size:22px;">
+بس المفاجأة الحقيقية هسه تبدأ... 🎂
+</p>
+
+
+<button id="showSurprise">
+اضغطي هنا حتى تشوفين المفاجأة 🎁
+</button>
+
+
+</div>
+
+
+
+
+
+
+<!-- المفاجأة -->
+
+<div id="surprise" style="display:none;">
+
+
+<div id="birthdayScene">
+
+
+<img 
+id="teddy"
+src="teddy.png"
+alt="دبدوب">
+
+
+<h2 id="wish">
+🎂 انفخي على الشموع لتطفئيها 🎂
+</h2>
+
+
+
+<div id="cakeContainer">
+
+
+<img
+id="cake"
+src="cake.png"
+alt="كيكة عيد ميلاد">
+
+
+
+<div id="age">
+20
+</div>
+
+
+
+<div class="flame flame1">
+🔥
+</div>
+
+
+<div class="flame flame2">
+🔥
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+<br>
+
+
+<button id="blow">
+انفخي الآن 💨
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- الرسالة -->
+
+<div id="message" style="display:none;">
+
+
+<h1>
+❤️ كل عام وأنتِ بألف خير ❤️
+</h1>
+
+
+<div id="letter"></div>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- الصوت -->
+
+
+<audio id="music" loop>
+
+<source src="birthday.mp3" type="audio/mpeg">
+
+</audio>
+
+
+
+
+
+<script src="script.js" defer></script>
+
+
+</body>
+
+</html>
